@@ -1,7 +1,5 @@
 Building a test is an important part of answering "Can I email?". All tests can be found in the root [`tests`](https://github.com/hteumeuleu/caniemail/tree/master/tests) folder.
 
-# Building a test
-
 1. Use the [`_template.html`](https://github.com/hteumeuleu/caniemail/tree/master/tests/_template.html) file to get started.
 2. Fill the name of the feature tested in the `<h1>`.
 3. Use the main table to add your tests. For each row, the first column describes the feature tested (such as a specific tag name or value for a CSS property). The second column is where the actual test belongs.
